@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pochannapeta Bhanu Prasad | Tax Technology & Compliance Professional</title>
+<meta name="description" content="Tax Technology and Compliance professional with 4+ years supporting enterprise tax platforms at Intuit and H&R Block. IRS MeF Compliance, ATS Validation, XML/XSD Testing, State Certification.">
+<meta property="og:title" content="Pochannapeta Bhanu Prasad | Tax Technology & Compliance Professional">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --w:#FFFFFF;--bg:#F7F9FC;--card:#FFFFFF;
+  --navy:#0B2545;--nmid:#163A63;--nlit:#1E4F86;
+  --gold:#B8954B;--glit:#D4AE6A;--gbg:#FDF8EE;
+  --txt:#1A2B3C;--mute:#5C6B7E;--lite:#8A96A3;
+  --bdr:#E2E8F0;--bdrlit:#EEF2F7;
+  --ok:#1C6E4A;
+  --xs:0 1px 4px rgba(11,37,69,.06);
+  --sm:0 4px 14px rgba(11,37,69,.09);
+  --md:0 12px 32px rgba(11,37,69,.13);
+  --lg:0 24px 60px rgba(11,37,69,.18);
+  --r:14px;--rs:8px;
+  --d:'Plus Jakarta Sans',sans-serif;--b:'Inter',sans-serif;
+  --ease:.25s cubic-bezier(.4,0,.2,1);
+}
+[data-theme=dark]{
+  --w:#0F1929;--bg:#0A1120;--card:#131F33;
+  --navy:#3A7BD5;--nmid:#2D63B0;--nlit:#4A8FE8;
+  --gold:#D4AE6A;--glit:#E8C882;--gbg:#14100A;
+  --txt:#E8EDF4;--mute:#9AAABF;--lite:#6B7D94;
+  --bdr:#1E3050;--bdrlit:#172540;
+  --xs:0 1px 4px rgba(0,0,0,.3);--sm:0 4px 14px rgba(0,0,0,.35);
+  --md:0 12px 32px rgba(0,0,0,.4);--lg:0 24px 60px rgba(0,0,0,.5);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--b);color:var(--txt);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{cursor:pointer;border:none;background:none;font-family:var(--b);}
+section{scroll-margin-top:72px;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--gold);color:#fff;}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px;}
+.sp{padding:96px 0;}
+.ey{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+.ey::before{content:"";width:24px;height:2px;background:var(--gold);border-radius:2px;}
+h2.st{font-family:var(--d);font-weight:800;font-size:clamp(26px,3.4vw,40px);color:var(--txt);letter-spacing:-.02em;line-height:1.1;margin-bottom:16px;}
+p.ss{font-size:17px;color:var(--mute);max-width:58ch;margin-bottom:52px;line-height:1.7;}
+.cx{text-align:center;}.cx .ey{justify-content:center;}.cx p.ss{margin:0 auto 52px;}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);}
+.rv.vi{opacity:1;transform:translateY(0);}
+.d1{transition-delay:.08s;}.d2{transition-delay:.16s;}.d3{transition-delay:.24s;}.d4{transition-delay:.32s;}.d5{transition-delay:.4s;}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--b);font-weight:600;font-size:14px;padding:13px 24px;border-radius:8px;border:1.5px solid transparent;transition:transform var(--ease),box-shadow var(--ease),background var(--ease),border-color var(--ease),color var(--ease);white-space:nowrap;}
+.btn svg{width:16px;height:16px;flex-shrink:0;}
+.bp{background:linear-gradient(135deg,var(--nmid),var(--navy));color:#fff;border-color:var(--navy);}
+.bp:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,37,69,.3);}
+.bg{background:linear-gradient(135deg,var(--glit),var(--gold));color:var(--navy);border-color:var(--gold);}
+.bg:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(184,149,75,.4);}
+.bo{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#fff;}
+.bo:hover{background:rgba(255,255,255,.15);transform:translateY(-2px);}
+.bq{background:transparent;border-color:var(--bdr);color:var(--mute);}
+.bq:hover{border-color:var(--gold);color:var(--gold);}
+.bb{width:100%;justify-content:center;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:200;background:rgba(247,249,252,.9);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--bdr);transition:background var(--ease);}
+[data-theme=dark] .nav{background:rgba(10,17,32,.92);}
+.ni{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:16px;}
+.brand{display:flex;align-items:center;gap:11px;}
+.bm{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--navy) 0%,var(--nlit) 100%);display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:14px;color:var(--glit);}
+.bn{font-family:var(--d);font-weight:700;font-size:15px;color:var(--txt);line-height:1.2;}
+.bt{font-size:11px;color:var(--mute);font-weight:500;}
+.nl{display:flex;align-items:center;gap:2px;}
+.nl a{font-size:13.5px;font-weight:500;color:var(--mute);padding:7px 13px;border-radius:7px;transition:color var(--ease),background var(--ease);}
+.nl a:hover{color:var(--txt);background:var(--bdrlit);}
+.nr{display:flex;align-items:center;gap:10px;}
+.tt{width:36px;height:36px;border-radius:8px;border:1px solid var(--bdr);background:var(--card);display:flex;align-items:center;justify-content:center;color:var(--mute);transition:all var(--ease);}
+.tt:hover{border-color:var(--gold);color:var(--gold);}
+.tt svg{width:16px;height:16px;}
+.bg-btn{display:none;width:38px;height:38px;border-radius:8px;border:1px solid var(--bdr);background:var(--card);align-items:center;justify-content:center;flex-direction:column;gap:4px;}
+.bl{width:18px;height:2px;background:var(--txt);border-radius:2px;transition:.25s;}
+.bg-btn.op .bl:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.bg-btn.op .bl:nth-child(2){opacity:0;}
+.bg-btn.op .bl:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+@media(max-width:1000px){
+  .nl{position:fixed;top:65px;left:0;right:0;bottom:0;background:var(--card);flex-direction:column;align-items:stretch;padding:16px;gap:4px;overflow-y:auto;opacity:0;pointer-events:none;transform:translateY(-12px);transition:opacity .25s ease,transform .25s ease;box-shadow:var(--md);}
+  .nl.op{opacity:1;pointer-events:all;transform:translateY(0);}
+  .nl a{padding:14px 16px;border-radius:10px;font-size:15px;}
+  .bg-btn{display:flex;}
+}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--navy) 0%,#0d1e38 50%,#0B2545 100%);color:#fff;padding:90px 0 80px;}
+.hg1{position:absolute;top:-100px;right:-80px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(184,149,75,.22) 0%,transparent 70%);pointer-events:none;}
+.hg2{position:absolute;bottom:-150px;left:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(30,79,134,.4) 0%,transparent 70%);pointer-events:none;}
+.hgrid{position:relative;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center;}
+.hl .ey{color:var(--glit);}.hl .ey::before{background:var(--glit);}
+h1.hn{font-family:var(--d);font-weight:800;font-size:clamp(30px,4.8vw,54px);line-height:1.06;letter-spacing:-.02em;margin-bottom:10px;}
+p.hr{font-family:var(--d);font-weight:600;font-size:clamp(16px,2vw,20px);color:var(--glit);margin-bottom:16px;}
+p.hs{font-size:15.5px;color:rgba(255,255,255,.75);max-width:56ch;margin-bottom:20px;line-height:1.7;}
+.hsum{background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);border-radius:var(--r);padding:20px 24px;margin-bottom:32px;font-size:14.5px;color:rgba(255,255,255,.82);line-height:1.7;max-width:58ch;}
+.hctas{display:flex;flex-wrap:wrap;gap:12px;}
+.haw{position:relative;width:260px;height:260px;flex-shrink:0;}
+.har{position:absolute;inset:-12px;border-radius:50%;border:1.5px solid rgba(212,174,106,.4);animation:spin 18s linear infinite;}
+.har2{position:absolute;inset:-24px;border-radius:50%;border:1px solid rgba(212,174,106,.18);animation:spin 30s linear infinite reverse;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.hav{width:260px;height:260px;border-radius:50%;background:linear-gradient(145deg,var(--nmid),#0a1928);border:3px solid var(--glit);display:flex;align-items:center;justify-content:center;box-shadow:var(--lg),0 0 0 8px rgba(184,149,75,.1);overflow:hidden;}
+.hav span{font-family:var(--d);font-weight:800;font-size:72px;color:var(--glit);letter-spacing:-.02em;}
+.hbadges{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;}
+.hbadge{font-size:12px;font-weight:600;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.9);}
+@media(max-width:860px){
+  .hgrid{grid-template-columns:1fr;gap:36px;text-align:center;}
+  .haw{width:180px;height:180px;margin:0 auto;}
+  .hav{width:180px;height:180px;}.hav span{font-size:50px;}
+  .har{inset:-10px;}.har2{inset:-20px;}
+  .hl .ey{justify-content:center;}
+  .hctas{justify-content:center;}.hbadges{justify-content:center;}
+  p.hs,.hsum{margin-left:auto;margin-right:auto;}
+}
+
+/* SNAPSHOT */
+.snap{background:var(--card);border-bottom:1px solid var(--bdr);}
+.snrow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:-50px;position:relative;z-index:5;padding-bottom:32px;}
+.snc{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);padding:22px 14px;text-align:center;margin:0 7px;box-shadow:var(--md);transition:transform var(--ease),box-shadow var(--ease);}
+.snc:hover{transform:translateY(-4px);box-shadow:var(--lg);}
+.snn{font-family:var(--d);font-weight:800;font-size:clamp(20px,2.2vw,26px);color:var(--navy);line-height:1;}
+[data-theme=dark] .snn{color:var(--glit);}
+.snn .g{color:var(--gold);}
+.snl{margin-top:8px;font-size:11.5px;font-weight:600;color:var(--mute);}
+@media(max-width:900px){.snrow{grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0 0;padding-bottom:24px;}.snc{margin:0;}}
+
+/* OPEN TO */
+.oto{background:var(--gbg);border-top:1px solid rgba(184,149,75,.15);border-bottom:1px solid rgba(184,149,75,.15);padding:52px 0;}
+[data-theme=dark] .oto{background:rgba(184,149,75,.05);}
+.otl{font-family:var(--d);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
+.otchips{display:flex;flex-wrap:wrap;gap:12px;}
+.otc{font-size:14px;font-weight:600;padding:10px 20px;border-radius:50px;border:1.5px solid var(--gold);color:var(--navy);background:rgba(184,149,75,.1);transition:all var(--ease);}
+[data-theme=dark] .otc{color:var(--glit);background:rgba(184,149,75,.12);}
+.otc:hover{background:var(--gold);color:#fff;transform:translateY(-2px);box-shadow:0 6px 16px rgba(184,149,75,.3);}
+
+/* ABOUT */
+.about{background:var(--bg);}
+.agrid{display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:start;}
+.as p{font-size:16px;color:var(--mute);margin-bottom:18px;line-height:1.75;}
+.as strong{color:var(--txt);font-weight:600;}
+.ajour{margin:28px 0;}
+.ajstep{font-size:14px;font-weight:600;color:var(--txt);padding:11px 18px;background:var(--card);border:1px solid var(--bdr);border-radius:8px;transition:all var(--ease);cursor:default;}
+.ajstep:hover{border-color:var(--gold);color:var(--gold);}
+.ajarr{text-align:center;color:var(--gold);font-size:20px;padding:3px 0;}
+.asidebar{display:flex;flex-direction:column;gap:18px;}
+.acard{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);padding:24px;box-shadow:var(--xs);}
+.acard h4{font-family:var(--d);font-weight:700;font-size:14px;color:var(--txt);margin-bottom:14px;}
+.prow{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.prow:last-child{margin-bottom:0;}
+.pico{width:36px;height:36px;border-radius:8px;background:var(--bg);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.pico svg{width:17px;height:17px;stroke:var(--gold);}
+.pl{font-size:10.5px;font-weight:600;color:var(--mute);letter-spacing:.05em;text-transform:uppercase;}
+.pv{font-size:13.5px;font-weight:600;color:var(--txt);}
+@media(max-width:960px){.agrid{grid-template-columns:1fr;gap:36px;}}
+
+/* TRUST */
+.trust{background:var(--card);}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.tc{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:28px 24px;transition:transform var(--ease),box-shadow var(--ease),border-color var(--ease);}
+.tc:hover{transform:translateY(-5px);box-shadow:var(--md);border-color:var(--glit);}
+.tci{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--nmid));display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+[data-theme=dark] .tci{background:linear-gradient(135deg,var(--nmid),var(--nlit));}
+.tci svg{width:22px;height:22px;stroke:var(--glit);}
+.tc h3{font-family:var(--d);font-weight:700;font-size:16px;color:var(--txt);margin-bottom:10px;}
+.tc p{font-size:14px;color:var(--mute);line-height:1.7;}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.tgrid{grid-template-columns:1fr;}}
+
+/* EXPERIENCE */
+.exp{background:var(--bg);}
+.etl{display:flex;flex-direction:column;gap:22px;}
+.ec{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);overflow:hidden;box-shadow:var(--xs);transition:box-shadow var(--ease);}
+.ec:hover{box-shadow:var(--md);}
+.eh{display:flex;align-items:center;justify-content:space-between;padding:28px 32px;cursor:pointer;gap:16px;transition:background var(--ease);}
+.eh:hover{background:var(--bg);}
+.ehl{display:flex;align-items:flex-start;gap:18px;flex:1;min-width:0;}
+.elo{width:52px;height:52px;border-radius:12px;border:1px solid var(--bdr);background:var(--bg);display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:14px;color:var(--gold);flex-shrink:0;}
+.em h3{font-family:var(--d);font-weight:700;font-size:18px;color:var(--txt);margin-bottom:4px;}
+.em .cli{font-size:13px;color:var(--gold);font-weight:600;margin-bottom:3px;}
+.em .loc{font-size:12.5px;color:var(--mute);}
+.etags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.etag{font-size:11.5px;font-weight:500;padding:4px 11px;border-radius:20px;background:var(--bg);border:1px solid var(--bdr);color:var(--mute);}
+.ehr{display:flex;flex-direction:column;align-items:flex-end;gap:10px;flex-shrink:0;}
+.ed{font-size:13px;font-weight:700;color:var(--navy);white-space:nowrap;}
+[data-theme=dark] .ed{color:var(--glit);}
+.ecur{font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;background:rgba(28,110,74,.15);color:var(--ok);border:1px solid rgba(28,110,74,.3);}
+.etog{width:32px;height:32px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);display:flex;align-items:center;justify-content:center;color:var(--mute);transition:all var(--ease);flex-shrink:0;}
+.etog svg{width:16px;height:16px;transition:transform .3s ease;}
+.ec.op .etog svg{transform:rotate(180deg);}
+.etog:hover{border-color:var(--gold);color:var(--gold);}
+.ebody{display:none;border-top:1px solid var(--bdr);}
+.ec.op .ebody{display:block;}
+.ebi{padding:32px;}
+.esec{margin-bottom:28px;}
+.esec:last-child{margin-bottom:0;}
+.est{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+.eigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.eic{background:var(--bg);border:1px solid var(--bdr);border-radius:10px;padding:16px;text-align:center;}
+.ein{font-family:var(--d);font-weight:800;font-size:20px;color:var(--navy);}
+[data-theme=dark] .ein{color:var(--glit);}
+.eil{font-size:12px;color:var(--mute);margin-top:4px;}
+.rl{display:flex;flex-direction:column;gap:10px;}
+.ri{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--mute);line-height:1.65;}
+.ri::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:8px;}
+.ri strong{color:var(--txt);font-weight:600;}
+.tc-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.tcc{font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:7px;background:var(--bg);border:1px solid var(--bdr);color:var(--txt);}
+.spr{background:var(--bg);border-radius:10px;padding:16px 18px;margin-bottom:14px;border-left:3px solid var(--gold);}
+.spr h5{font-family:var(--d);font-weight:700;font-size:14px;color:var(--txt);margin-bottom:10px;}
+@media(max-width:680px){.eh{padding:20px;}.ebi{padding:20px;}.eigrid{grid-template-columns:1fr 1fr;}}
+
+/* PROJECT IMPACT */
+.proj{background:var(--navy);color:#fff;padding:96px 0;}
+.proj .ey{color:var(--glit);}.proj .ey::before{background:var(--glit);}
+.proj h2.st{color:#fff;}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.pc{background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);border-radius:var(--r);padding:30px 26px;transition:transform var(--ease),border-color var(--ease),background var(--ease);}
+.pc:hover{transform:translateY(-6px);border-color:var(--glit);background:rgba(255,255,255,.11);}
+.pci{font-size:30px;margin-bottom:16px;}
+.pc h3{font-family:var(--d);font-weight:700;font-size:17px;color:#fff;margin-bottom:6px;}
+.pcs{font-size:12.5px;color:var(--glit);font-weight:600;margin-bottom:16px;}
+.pits{display:flex;flex-direction:column;gap:8px;}
+.pit{display:flex;align-items:center;gap:10px;font-size:13.5px;color:rgba(255,255,255,.8);}
+.pit::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--glit);flex-shrink:0;}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr;}}
+
+/* SKILLS */
+.skills{background:var(--card);}
+.skgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.skc{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:24px 18px;text-align:center;cursor:pointer;transition:transform var(--ease),box-shadow var(--ease),border-color var(--ease);}
+.skc:hover{transform:translateY(-5px);box-shadow:var(--md);border-color:var(--glit);}
+.skb{width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--nmid));display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:13px;color:var(--glit);}
+[data-theme=dark] .skb{background:linear-gradient(135deg,var(--nmid),var(--nlit));}
+.skn{font-size:13.5px;font-weight:700;color:var(--txt);margin-bottom:4px;}
+.skh{font-size:11.5px;color:var(--mute);}
+@media(max-width:860px){.skgrid{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:560px){.skgrid{grid-template-columns:repeat(2,1fr);}}
+
+/* TOOLS */
+.tools{background:var(--bg);}
+.tlgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;}
+.tlc{background:var(--card);border:1px solid var(--bdr);border-radius:10px;padding:18px 14px;text-align:center;transition:transform var(--ease),border-color var(--ease);}
+.tlc:hover{transform:translateY(-3px);border-color:var(--glit);}
+.tli{font-size:26px;margin-bottom:8px;}
+.tln{font-size:12.5px;font-weight:600;color:var(--txt);}
+@media(max-width:860px){.tlgrid{grid-template-columns:repeat(4,1fr);}}
+@media(max-width:560px){.tlgrid{grid-template-columns:repeat(3,1fr);}}
+
+/* ACHIEVEMENTS */
+.ach{background:linear-gradient(160deg,var(--navy),#0d1e38);color:#fff;padding:96px 0;}
+.ach .ey{color:var(--glit);}.ach .ey::before{background:var(--glit);}
+.ach h2.st{color:#fff;}
+.ach p.ss{color:rgba(255,255,255,.75);}
+.achgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;}
+.acard{background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:28px 18px;text-align:center;transition:transform var(--ease),border-color var(--ease);}
+.acard:hover{transform:translateY(-5px);border-color:var(--glit);}
+.an{font-family:var(--d);font-weight:800;font-size:clamp(24px,2.8vw,34px);color:var(--glit);line-height:1;}
+.al{margin-top:10px;font-size:13px;color:rgba(255,255,255,.75);line-height:1.4;}
+@media(max-width:920px){.achgrid{grid-template-columns:repeat(2,1fr);}}
+
+/* TESTIMONIAL */
+.rec{background:var(--card);}
+.rf{background:linear-gradient(135deg,var(--navy),#0e2340);border-radius:20px;padding:48px;color:#fff;margin-bottom:24px;position:relative;overflow:hidden;}
+.rf::before{content:"\201C";position:absolute;top:-20px;right:30px;font-size:180px;font-family:Georgia,serif;color:rgba(212,174,106,.15);line-height:1;pointer-events:none;}
+.rq{font-size:17px;line-height:1.8;color:rgba(255,255,255,.92);margin-bottom:28px;font-style:italic;position:relative;}
+.rau{display:flex;align-items:center;gap:16px;}
+.rav{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--glit),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:18px;color:var(--navy);}
+.ran{font-family:var(--d);font-weight:700;font-size:16px;color:#fff;}
+.rat{font-size:13px;color:var(--glit);}
+.rbadges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;}
+.rb{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.9);}
+.rs{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:28px;font-size:15.5px;color:var(--mute);line-height:1.75;border-left:4px solid var(--gold);}
+
+/* EDUCATION */
+.edu{background:var(--bg);}
+.edgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.edc{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);padding:30px 28px;display:flex;gap:20px;align-items:flex-start;box-shadow:var(--xs);transition:transform var(--ease),box-shadow var(--ease);}
+.edc:hover{transform:translateY(-4px);box-shadow:var(--md);}
+.edi{width:50px;height:50px;border-radius:12px;background:linear-gradient(135deg,var(--glit),var(--gold));display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.edi svg{width:24px;height:24px;stroke:var(--navy);}
+.edc h3{font-family:var(--d);font-weight:700;font-size:17px;color:var(--txt);margin-bottom:6px;}
+.edc .esc{font-size:13.5px;color:var(--mute);margin-bottom:5px;line-height:1.5;}
+.edc .eyr{font-size:13px;font-weight:700;color:var(--gold);}
+@media(max-width:680px){.edgrid{grid-template-columns:1fr;}}
+
+/* CONTACT */
+.contact{background:linear-gradient(160deg,var(--navy),#0d1e38);color:#fff;padding:96px 0;}
+.contact .ey{color:var(--glit);}.contact .ey::before{background:var(--glit);}
+.contact h2.st{color:#fff;}.contact p.ss{color:rgba(255,255,255,.75);}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+.ccards{display:flex;flex-direction:column;gap:14px;margin-bottom:28px;}
+.cch{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:18px 22px;transition:transform var(--ease),border-color var(--ease),background var(--ease);}
+.cch:hover{transform:translateY(-2px);border-color:var(--glit);background:rgba(255,255,255,.12);}
+.cchi{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--glit);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.cchi svg{width:18px;height:18px;stroke:var(--glit);}
+.ccl{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--glit);margin-bottom:2px;}
+.ccv{font-size:14.5px;font-weight:500;color:#fff;word-break:break-word;}
+.cfw{background:rgba(255,255,255,.07);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);border-radius:var(--r);padding:36px;}
+.cfw h3{font-family:var(--d);font-weight:700;font-size:19px;color:#fff;margin-bottom:24px;}
+.fr{margin-bottom:18px;}
+.fr label{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.65);margin-bottom:8px;}
+.fr input,.fr textarea{width:100%;background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.2);border-radius:8px;padding:12px 16px;font-family:var(--b);font-size:14px;color:#fff;transition:border-color var(--ease);}
+.fr input::placeholder,.fr textarea::placeholder{color:rgba(255,255,255,.35);}
+.fr input:focus,.fr textarea:focus{border-color:var(--glit);outline:none;}
+.fr textarea{resize:vertical;min-height:120px;}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.fnote{font-size:12px;color:rgba(255,255,255,.45);margin-top:14px;}
+@media(max-width:880px){.cgrid{grid-template-columns:1fr;}}
+@media(max-width:540px){.fr2{grid-template-columns:1fr;}}
+
+/* FLOAT */
+.fb{position:fixed;bottom:28px;right:28px;z-index:150;display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--glit),var(--gold));color:var(--navy);font-family:var(--b);font-weight:700;font-size:14px;padding:14px 24px;border-radius:50px;box-shadow:0 8px 28px rgba(184,149,75,.45);opacity:0;transform:translateY(16px) scale(.95);transition:opacity .4s ease,transform .4s ease,box-shadow .25s ease;pointer-events:none;}
+.fb.show{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;}
+.fb:hover{box-shadow:0 14px 36px rgba(184,149,75,.55);transform:translateY(-3px) scale(1.02);}
+.fb svg{width:16px;height:16px;}
+@media(max-width:480px){.fb{right:16px;bottom:16px;padding:12px 18px;font-size:13px;}}
+
+/* FOOTER */
+.foot{background:#071A33;color:rgba(255,255,255,.55);padding:52px 0 40px;}
+.fgrid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;margin-bottom:40px;}
+.ftag{font-size:15px;font-weight:500;color:rgba(255,255,255,.85);max-width:52ch;margin-bottom:12px;line-height:1.6;}
+.fsub{font-size:13px;color:rgba(255,255,255,.5);}
+.flinks{display:flex;flex-direction:column;gap:12px;align-items:flex-end;}
+.flink{display:flex;align-items:center;gap:8px;font-size:13.5px;color:rgba(255,255,255,.7);transition:color var(--ease);}
+.flink:hover{color:var(--glit);}
+.flink svg{width:15px;height:15px;}
+.fbot{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12.5px;}
+@media(max-width:680px){.fgrid{grid-template-columns:1fr;}.flinks{align-items:flex-start;}}
+
+/* MODAL */
+.mo{position:fixed;inset:0;z-index:300;background:rgba(11,37,69,.65);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .3s ease;}
+.mo.op{opacity:1;pointer-events:all;}
+.md{background:var(--card);border-radius:18px;padding:40px;max-width:500px;width:100%;box-shadow:var(--lg);transform:scale(.92) translateY(16px);transition:transform .3s ease;position:relative;}
+.mo.op .md{transform:scale(1) translateY(0);}
+.mclose{position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:8px;background:var(--bg);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;color:var(--mute);cursor:pointer;transition:all var(--ease);}
+.mclose:hover{border-color:var(--gold);color:var(--gold);}
+.mclose svg{width:16px;height:16px;}
+.mico{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--nmid));display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+.mico span{font-family:var(--d);font-weight:800;font-size:16px;color:var(--glit);}
+.md h3{font-family:var(--d);font-weight:700;font-size:20px;color:var(--txt);margin-bottom:8px;}
+.mwl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:16px 0 8px;}
+.md p{font-size:14.5px;color:var(--mute);line-height:1.7;}
+.mimp{margin-top:16px;background:var(--bg);border-radius:8px;padding:14px;font-size:13.5px;color:var(--mute);border-left:3px solid var(--gold);}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="top">
+  <div class="wrap ni">
+    <div class="brand">
+      <div class="bm">BP</div>
+      <div><div class="bn">Bhanu Prasad</div><div class="bt">Tax Technology & Compliance</div></div>
+    </div>
+    <nav class="nl" id="navLinks">
+      <a href="#about">About</a><a href="#experience">Experience</a>
+      <a href="#skills">Skills</a><a href="#achievements">Achievements</a>
+      <a href="#testimonial">Recognition</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nr">
+      <button class="tt" id="themeBtn" aria-label="Toggle dark mode">
+        <svg id="themeIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button class="bg-btn" id="burger" aria-label="Menu" aria-expanded="false">
+        <div class="bl"></div><div class="bl"></div><div class="bl"></div>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hg1"></div><div class="hg2"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div class="hl">
+        <div class="ey rv">Tax Technology & Compliance Professional</div>
+        <h1 class="hn rv d1">Pochannapeta<br>Bhanu Prasad</h1>
+        <p class="hr rv d2">Tax Technology & Compliance Professional</p>
+        <p class="hs rv d2">Specializing in IRS MeF Compliance, ATS Validation, Tax Software Testing, State Certification, Federal & Multi-State Tax Systems, and Quality Assurance for Enterprise Tax Platforms.</p>
+        <div class="hsum rv d3">Tax Technology and Compliance professional with 4+ years of experience supporting enterprise tax software platforms, federal and state tax compliance initiatives, IRS MeF standards, ATS validation, XML/XSD testing, and tax operations. Experienced across Intuit, H&R Block, and high-volume US tax environments.</div>
+        <div class="hctas rv d4">
+          <a href="resume.pdf" download class="btn bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download Resume</a>
+          <a href="#contact" class="btn bo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg>Contact Me</a>
+          <a href="https://www.linkedin.com/in/bhanu-prasad-pochannapeta-89028225a" target="_blank" rel="noopener" class="btn bo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn Profile</a>
+          <a href="https://wa.me/917673979723?text=Hi%20Bhanu%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect." target="_blank" rel="noopener" class="btn bo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>Schedule a Conversation</a>
+        </div>
+        <div class="hbadges rv d5">
+          <span class="hbadge">IRS MeF Compliance</span><span class="hbadge">ATS Validation</span><span class="hbadge">XML/XSD Testing</span><span class="hbadge">State Certification</span><span class="hbadge">Intuit · H&R Block</span>
+        </div>
+      </div>
+      <div class="haw rv d3"><div class="har2"></div><div class="har"></div><div class="hav"><span>BP</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER SNAPSHOT -->
+<div class="snap">
+  <div class="wrap">
+    <div class="snrow">
+      <div class="snc rv"><div class="snn"><span data-count="4" data-suffix="+">0</span></div><div class="snl">Years Experience</div></div>
+      <div class="snc rv d1"><div class="snn"><span data-count="2000" data-suffix="+">0</span></div><div class="snl">Tax Returns Processed</div></div>
+      <div class="snc rv d2"><div class="snn"><span data-count="100" data-suffix="%">0</span></div><div class="snl">Compliance Success</div></div>
+      <div class="snc rv d3"><div class="snn"><span data-count="10" data-suffix="+">0</span></div><div class="snl">States Tested</div></div>
+      <div class="snc rv d4"><div class="snn">Top <span class="g">10</span></div><div class="snl">of 100+ Performers</div></div>
+      <div class="snc rv d5"><div class="snn" style="font-size:13px;font-family:var(--d);line-height:1.3;">Intuit &amp; <span class="g">H&R Block</span></div><div class="snl">Client Engagements</div></div>
+      <div class="snc rv"><div class="snn"><span data-count="30" data-suffix="%">0</span></div><div class="snl">Testing Efficiency Gain</div></div>
+      <div class="snc rv d1"><div class="snn" style="font-size:13px;font-family:var(--d);">IRS <span class="g">MeF</span></div><div class="snl">Compliance Expertise</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- OPEN TO -->
+<div class="oto">
+  <div class="wrap">
+    <div class="otl rv">Open to Opportunities</div>
+    <div class="otchips rv d1">
+      <span class="otc">Tax Technology Analyst</span><span class="otc">Tax Compliance Analyst</span><span class="otc">Tax Transformation Consultant</span><span class="otc">Tax Operations Specialist</span><span class="otc">Tax QA Analyst</span><span class="otc">IRS Compliance Analyst</span><span class="otc">Tax Product Analyst</span><span class="otc">Tax Software Consultant</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about sp" id="about">
+  <div class="wrap">
+    <div class="agrid">
+      <div class="as">
+        <p class="ey rv">About Me</p>
+        <h2 class="st rv">A Career Built at the Intersection of Tax and Technology</h2>
+        <div class="rv d1">
+          <p>I didn't start in a QA lab — I started in tax. My career began preparing and reviewing <strong>2,000+ individual US tax returns</strong> at KHOB Solutions, working directly with IRS notices, CP letters, FBAR filings, and client audit correspondence. That foundation gave me something most QA professionals simply don't have: genuine, first-hand fluency in the tax domain itself.</p>
+          <p>That depth became a competitive edge when I moved into tax technology. At <strong>Speridian Technologies</strong> on H&R Block's platform, I was selected as 1 of 10 from a 100+ member team for full-time conversion — promoted directly into a specialized tax technology QA role because I could bridge the gap between business requirements and technical execution in ways pure-technical testers couldn't.</p>
+          <p>At <strong>CriticalRiver Technologies</strong>, I took that experience into Intuit's enterprise ecosystem — validating Lacerte and ProSeries releases across six form modules and 10+ states, owning defect lifecycle management in JIRA, and helping the team achieve <strong>100% Print Form Approval compliance</strong> across Tax Year 2024 and 2025. I received formal appreciation from both the US Plano team and Bangalore Nexus for quality contributions.</p>
+          <p>Today I'm someone who can read an IRS MeF specification and then write a test case against it. I understand what a failed ATS submission means for a tax filer — not just for a test suite. My MBA in Finance and B.Com in Computers give me the academic grounding to work confidently across <strong>business strategy, financial compliance, and technical systems</strong>.</p>
+        </div>
+        <div class="ajour rv d2">
+          <div class="ajstep">Tax Operations & US Tax Preparation</div>
+          <div class="ajarr">↓</div>
+          <div class="ajstep">Tax Compliance & IRS Notice Resolution</div>
+          <div class="ajarr">↓</div>
+          <div class="ajstep">Tax Software QA & ATS Validation</div>
+          <div class="ajarr">↓</div>
+          <div class="ajstep">Enterprise Tax Platforms — Intuit & H&R Block</div>
+        </div>
+      </div>
+      <div class="asidebar rv d2">
+        <div class="acard">
+          <h4>Professional Profile</h4>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="pl">Location</div><div class="pv">Hyderabad, India</div></div></div>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div><div><div class="pl">Experience</div><div class="pv">4+ Years in Tax Technology</div></div></div>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div><div><div class="pl">Education</div><div class="pv">MBA Finance · B.Com Computers</div></div></div>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div><div class="pl">Languages</div><div class="pv">English · Hindi · Telugu</div></div></div>
+        </div>
+        <div class="acard">
+          <h4>Core Strengths</h4>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div><div><div class="pl">Domain</div><div class="pv">US Tax Law & IRS Compliance</div></div></div>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><div><div class="pl">Technical</div><div class="pv">QA Engineering & XML/XSD</div></div></div>
+          <div class="prow"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><div><div class="pl">Collaboration</div><div class="pv">Onsite, Offshore & Cross-Functional</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY TRUST ME -->
+<section class="trust sp">
+  <div class="wrap">
+    <p class="ey cx rv">Why Teams Trust Me</p>
+    <h2 class="st cx rv">How I Show Up on Every Engagement</h2>
+    <p class="ss cx rv d1">I come with an ownership mindset, not a contractor mentality. Here's what that looks like in practice across every team I've joined.</p>
+    <div class="tgrid">
+      <div class="tc rv"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Rapid Ramp-Up</h3><p>I quickly absorb enterprise tax systems, internal tools, and compliance workflows — contributing meaningfully from early in each engagement without needing extended onboarding time.</p></div>
+      <div class="tc rv d1"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div><h3>Ownership Mindset</h3><p>I manage critical deliverables independently — owning the full defect lifecycle, from identification through regression sign-off, without waiting to be directed at each step.</p></div>
+      <div class="tc rv d2"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div><h3>Quality-First Approach</h3><p>I've maintained 100% Print Form Approval compliance across multiple tax years. Stable, low-risk releases with zero compliance failures are a consistent outcome of my testing work.</p></div>
+      <div class="tc rv"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><h3>Cross-Team Collaboration</h3><p>I've worked effectively across offshore teams, onsite US counterparts, Nexus teams, development, QA, and compliance reviewers — adapting communication style to each audience.</p></div>
+      <div class="tc rv d1"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div><h3>Process Excellence</h3><p>I maintain detailed test documentation, Limit Documentation (LD), and compliance tracking throughout every cycle — creating audit-ready records essential in regulated tax software environments.</p></div>
+      <div class="tc rv d2"><div class="tci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div><h3>Continuous Learning</h3><p>I'm actively expanding into automation scripting, Python, and AI-assisted testing tools — building technical depth to stay ahead of how tax technology is evolving, not just how it works today.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp sp" id="experience">
+  <div class="wrap">
+    <p class="ey rv">Professional Experience</p>
+    <h2 class="st rv">Where I've Built My Expertise</h2>
+    <p class="ss rv d1">Four years. Three companies. Two enterprise clients. Progressively specialized roles. Click any card to expand the full detail.</p>
+    <div class="etl">
+
+      <!-- CriticalRiver -->
+      <div class="ec rv" id="e1">
+        <div class="eh" onclick="tog('e1')">
+          <div class="ehl">
+            <div class="elo">CR</div>
+            <div class="em">
+              <h3>QA Tax Analyst</h3>
+              <div class="cli">CriticalRiver Technologies · Client: Intuit Inc. (ProTax — Lacerte & ProSeries)</div>
+              <div class="loc">Hyderabad, India</div>
+              <div class="etags"><span class="etag">ATS Validation</span><span class="etag">IRS MeF</span><span class="etag">2D Barcode</span><span class="etag">XML/XSD</span><span class="etag">JIRA</span></div>
+            </div>
+          </div>
+          <div class="ehr">
+            <span class="ed">Aug 2025 – Present</span>
+            <span class="ecur">Current Role</span>
+            <button class="etog" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+        </div>
+        <div class="ebody">
+          <div class="ebi">
+            <div class="esec">
+              <div class="est">Role Overview</div>
+              <p style="font-size:15px;color:var(--mute);line-height:1.75;">I work as a QA Tax Analyst supporting Intuit's ProTax division — responsible for enterprise compliance testing of Lacerte and ProSeries, two of the most widely used professional tax platforms in the US. My work ensures every release meets federal and state regulatory standards before it reaches tax professionals and their clients.</p>
+            </div>
+            <div class="esec">
+              <div class="est">Business Impact</div>
+              <div class="eigrid">
+                <div class="eic"><div class="ein">TY24–25</div><div class="eil">Tax Years Supported</div></div>
+                <div class="eic"><div class="ein">10+</div><div class="eil">States Validated</div></div>
+                <div class="eic"><div class="ein">100%</div><div class="eil">Print Form Approval</div></div>
+                <div class="eic"><div class="ein">6</div><div class="eil">Form Modules Covered</div></div>
+                <div class="eic"><div class="ein">Zero</div><div class="eil">Compliance Failures</div></div>
+                <div class="eic"><div class="ein">2</div><div class="eil">Formal Recognitions</div></div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Detailed Responsibilities</div>
+              <div class="rl">
+                <div class="ri"><strong>ATS Validation & 2D Barcode Testing:</strong> I validate ATS test returns and 2D barcode generation across ~10 states (MI, MT, WI, ME, CT, WA, DE, IL, MN) and all six form modules — Individual (1040), S-Corp (1120-S), C-Corp (1120-C), Partnership (1065), Fiduciary (1041), and Estate & Trust — maintaining 100% Print Form Approval compliance across all tested tax years.</div>
+                <div class="ri"><strong>IRS MeF Compliance:</strong> I verify XML and XSD schema integrity using Altova XML Spy and XML Notepad, aligning e-file output with updated IRS Modernized e-File specifications before each release. I cross-reference OSI publications, IRS MeF bulletins, and state DOR updates to ensure test scenarios reflect current requirements.</div>
+                <div class="ri"><strong>Graphic Rollovers, OSI Updates & Input Sheet Testing:</strong> I execute full-cycle compliance testing across Graphic Rollovers, OSI updates, and Input Sheet changes — ensuring each release meets IRS and state DOR standards before deployment.</div>
+                <div class="ri"><strong>Print Form Approval:</strong> I classify high-volume test clients in DNA to support Print Form Approval workflows, achieving zero compliance failures across all reviewed federal and state form sets throughout TY24 and TY25.</div>
+                <div class="ri"><strong>Defect Lifecycle Management in JIRA:</strong> I own the complete defect lifecycle — from identification and documentation through regression validation and sign-off — coordinating between onsite project leads and offshore development teams to ensure timely resolution.</div>
+                <div class="ri"><strong>UAT Support & Pre-Release Smoke Testing:</strong> I support smoke testing and UAT sign-off cycles, flagging critical defects prior to IRS submission windows to prevent filing delays. My testing directly informs go/no-go release decisions.</div>
+                <div class="ri"><strong>Cross-Functional Regulatory Review:</strong> I collaborate with QA leads, development, and compliance reviewers to validate updated IRS MeF specs and DOR bulletins — keeping test coverage current with regulatory requirements ahead of each release.</div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Key Achievements</div>
+              <div class="rl">
+                <div class="ri">Received formal appreciation from the <strong>US Plano team and Bangalore Nexus</strong> for quality contributions and defect-free delivery on the ProTax project.</div>
+                <div class="ri">Maintained <strong>100% Print Form Approval compliance</strong> across all reviewed form sets for Tax Year 2024 and 2025 — zero compliance failures.</div>
+                <div class="ri">Validated compliance for all <strong>six form modules</strong> — the full breadth of Lacerte and ProSeries filing scope.</div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Technologies Used</div>
+              <div class="tc-chips"><span class="tcc">Intuit Lacerte</span><span class="tcc">ProSeries</span><span class="tcc">Altova XML Spy</span><span class="tcc">XML Notepad</span><span class="tcc">JIRA</span><span class="tcc">Azure DevOps</span><span class="tcc">GitHub</span><span class="tcc">DNA</span><span class="tcc">Jenkins</span><span class="tcc">Notepad++</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Speridian -->
+      <div class="ec rv d1" id="e2">
+        <div class="eh" onclick="tog('e2')">
+          <div class="ehl">
+            <div class="elo">SP</div>
+            <div class="em">
+              <h3>QA Tax Analyst</h3>
+              <div class="cli">Speridian Technologies · Client: H&R Block (HRBS & OLA Projects)</div>
+              <div class="loc">Bangalore, India</div>
+              <div class="etags"><span class="etag">State Certification</span><span class="etag">FVC Testing</span><span class="etag">Form Mapper</span><span class="etag">Tax Automation</span><span class="etag">TSR Management</span></div>
+            </div>
+          </div>
+          <div class="ehr">
+            <span class="ed">Oct 2023 – Jun 2025</span>
+            <button class="etog" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+        </div>
+        <div class="ebody">
+          <div class="ebi">
+            <div class="esec">
+              <div class="est">Role Overview</div>
+              <p style="font-size:15px;color:var(--mute);line-height:1.75;">At Speridian, I supported H&R Block's tax software compliance and customer-facing operations across two projects — the HRBS certification project and the OLA customer support project. I was selected as 1 of 10 from 100+ contractors for full-time conversion based on performance across both engagements. This is where I transitioned from tax operations into specialized tax technology QA.</p>
+            </div>
+            <div class="esec">
+              <div class="est">Business Impact</div>
+              <div class="eigrid">
+                <div class="eic"><div class="ein">KY + UT</div><div class="eil">States Certified</div></div>
+                <div class="eic"><div class="ein">30%</div><div class="eil">Manual Testing Reduction</div></div>
+                <div class="eic"><div class="ein">Top 10</div><div class="eil">of 100+ Performers</div></div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">HRBS Project (May 2024 – Jun 2025)</div>
+              <div class="spr">
+                <div class="rl">
+                  <div class="ri"><strong>State DOR Certification — Kentucky & Utah:</strong> I led end-to-end certification for both states — managing Tax Sample Requests (TSR), coordinating form validation with DOR reviewers, and ensuring H&R Block's DIY platform met state-mandated compliance standards for each filing season.</div>
+                  <div class="ri"><strong>Field Value Comparison (FVC) & Form Mapper Testing:</strong> I executed detailed FVC testing to validate XML and .TAX file integrity across H&R Block's DIY software — confirming every field value mapped correctly from user input to e-file output, a critical control for preventing incorrect filings.</div>
+                  <div class="ri"><strong>Tax Table & Tax Rate Automation:</strong> I automated Tax Table and Tax Rate validation workflows, reducing manual testing effort by an estimated 30% during peak tax season — one of my most significant efficiency contributions during this engagement.</div>
+                  <div class="ri"><strong>ATS Submission Testing:</strong> I prepared ATS test returns for state approval submissions, ensuring the platform's state-specific filing logic met DOR certification requirements before public release.</div>
+                  <div class="ri"><strong>Limit Documentation (LD):</strong> I developed and maintained Limit Documentation to communicate software constraints clearly to stakeholders and end-users — reducing support escalations during filing season.</div>
+                </div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">OLA Project (Nov 2023 – Apr 2024)</div>
+              <div class="spr">
+                <div class="rl">
+                  <div class="ri"><strong>Tax Customer Support via Live Chat:</strong> I handled high-volume customer queries on US federal and state tax rules, deductions, credits, and filing requirements — providing real-time, accurate guidance during peak filing season under strict compliance standards.</div>
+                  <div class="ri"><strong>Software Issue Escalation:</strong> I identified and escalated DIY software defects to technical teams, ensuring filing workflows stayed IRS-compliant throughout the filing season. My ability to distinguish tax logic errors from software bugs was a key contribution here.</div>
+                  <div class="ri"><strong>Regulatory Currency:</strong> I maintained current knowledge of annual IRS and state tax law changes to deliver consistent, audit-ready guidance across all customer interactions.</div>
+                </div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Technologies Used</div>
+              <div class="tc-chips"><span class="tcc">H&R Block (HRBS)</span><span class="tcc">DIY Online Software</span><span class="tcc">JIRA</span><span class="tcc">Azure DevOps</span><span class="tcc">XML Notepad</span><span class="tcc">Notepad++</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KHOB -->
+      <div class="ec rv d2" id="e3">
+        <div class="eh" onclick="tog('e3')">
+          <div class="ehl">
+            <div class="elo">KH</div>
+            <div class="em">
+              <h3>Senior Tax Analyst</h3>
+              <div class="cli">KHOB Solutions Pvt Ltd</div>
+              <div class="loc">Hyderabad, India</div>
+              <div class="etags"><span class="etag">Form 1040</span><span class="etag">1040NR</span><span class="etag">FBAR</span><span class="etag">IRS Notices</span><span class="etag">Audit Support</span></div>
+            </div>
+          </div>
+          <div class="ehr">
+            <span class="ed">Oct 2021 – Sept 2023</span>
+            <button class="etog" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+        </div>
+        <div class="ebody">
+          <div class="ebi">
+            <div class="esec">
+              <div class="est">Role Overview</div>
+              <p style="font-size:15px;color:var(--mute);line-height:1.75;">This is where my career in US taxation began. At KHOB Solutions, I prepared and reviewed US individual tax returns at high volume — working directly in the regulatory environment that enterprise tax software is built to serve. The experience I built here, reading IRS code sections, responding to CP notices, and representing clients in audits, is what sets me apart from QA professionals who only know the software side.</p>
+            </div>
+            <div class="esec">
+              <div class="est">Business Impact</div>
+              <div class="eigrid">
+                <div class="eic"><div class="ein">2,000+</div><div class="eil">Returns Processed</div></div>
+                <div class="eic"><div class="ein">100%</div><div class="eil">Submission Accuracy</div></div>
+                <div class="eic"><div class="ein">Multiple</div><div class="eil">IRS Audits Supported</div></div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Detailed Responsibilities</div>
+              <div class="rl">
+                <div class="ri"><strong>Form 1040 & 1040NR Preparation:</strong> I prepared and reviewed 2,000+ individual US tax returns for resident and non-resident filers — including complex returns with multiple income sources, deductions, credits, and multi-state filings. Every return was validated for accuracy before e-file submission.</div>
+                <div class="ri"><strong>FBAR & W-7 Filings:</strong> I handled FinCEN 114 (FBAR) filings for clients with foreign financial accounts and prepared W-7 ITIN applications for non-resident individuals — both high-stakes, compliance-critical processes with hard IRS deadlines.</div>
+                <div class="ri"><strong>IRS Notice Resolution:</strong> I resolved IRS and state tax notices by liaising directly with government agencies — managing CP notices, balance-due letters, and audit correspondence. Timely clearance required deep knowledge of IRS procedures, response timelines, and documentation standards.</div>
+                <div class="ri"><strong>Tax Research:</strong> I researched IRS code sections, revenue procedures, and state regulations to identify legitimate deductions and credits — reducing client tax liability while maintaining full compliance. This research discipline directly carries over into how I interpret IRS MeF specifications in my QA work today.</div>
+                <div class="ri"><strong>Audit Support & Client Representation:</strong> I represented clients during IRS and state tax audits — preparing documentation packages, responding to examiner inquiries, and managing the audit process through resolution.</div>
+                <div class="ri"><strong>Tax Planning:</strong> I provided forward-looking guidance on estimated payment obligations, withholding adjustments, and filing strategy to minimize year-end tax liability within compliance bounds.</div>
+                <div class="ri"><strong>Pre-Submission Data Validation:</strong> I validated all tax data for accuracy and completeness before e-file submission — a disciplined approach that directly shaped the systematic pre-release validation habits I bring to software QA today.</div>
+              </div>
+            </div>
+            <div class="esec">
+              <div class="est">Technologies Used</div>
+              <div class="tc-chips"><span class="tcc">Drake Tax Software</span><span class="tcc">IRS e-Services</span><span class="tcc">FinCEN BSA E-Filing</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT IMPACT -->
+<section class="proj">
+  <div class="wrap">
+    <p class="ey rv">Project Impact</p>
+    <h2 class="st rv" style="color:#fff;">Key Projects I've Contributed To</h2>
+    <p class="ss rv d1" style="color:rgba(255,255,255,.75);margin-bottom:40px;">Enterprise engagements where I delivered measurable compliance and quality outcomes that mattered at scale.</p>
+    <div class="pgrid">
+      <div class="pc rv"><div class="pci">🏢</div><h3>Intuit ProTax Project</h3><div class="pcs">CriticalRiver Technologies · TY24–TY25</div><div class="pits"><div class="pit">Lacerte & ProSeries QA</div><div class="pit">IRS MeF Compliance Testing</div><div class="pit">ATS Validation — 10+ States</div><div class="pit">XML/XSD Schema Verification</div><div class="pit">Multi-State Certification</div><div class="pit">2D Barcode Testing</div><div class="pit">Defect Lifecycle — JIRA</div></div></div>
+      <div class="pc rv d1"><div class="pci">🔷</div><h3>H&R Block HRBS Project</h3><div class="pcs">Speridian Technologies · TY24</div><div class="pits"><div class="pit">Kentucky DOR Certification</div><div class="pit">Utah DOR Certification</div><div class="pit">ATS Submission Testing</div><div class="pit">Field Value Comparison (FVC)</div><div class="pit">Form Mapper Testing</div><div class="pit">Tax Automation (30% gain)</div><div class="pit">Limit Documentation (LD)</div></div></div>
+      <div class="pc rv d2"><div class="pci">📋</div><h3>KHOB Tax Operations</h3><div class="pcs">KHOB Solutions · TY21–TY23</div><div class="pits"><div class="pit">2,000+ Returns Processed</div><div class="pit">IRS Notice Resolution</div><div class="pit">FBAR & W-7 Filings</div><div class="pit">Audit Representation</div><div class="pit">Tax Research & Planning</div><div class="pit">Pre-Submission Validation</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills sp" id="skills">
+  <div class="wrap">
+    <p class="ey rv">Skills & Expertise</p>
+    <h2 class="st rv">What I Bring to the Table</h2>
+    <p class="ss rv d1">Click any skill card to learn exactly what it means, how I've applied it, and the business impact it delivered.</p>
+    <div class="skgrid">
+      <div class="skc rv" onclick="om('ats')"><div class="skb">ATS</div><div class="skn">ATS Validation</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d1" onclick="om('mef')"><div class="skb">MeF</div><div class="skn">IRS MeF Compliance</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d2" onclick="om('xml')"><div class="skb">XML</div><div class="skn">XML/XSD Validation</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d3" onclick="om('dor')"><div class="skb">DOR</div><div class="skn">State DOR Certification</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv" onclick="om('bar')"><div class="skb">2D</div><div class="skn">2D Barcode Testing</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d1" onclick="om('jira')"><div class="skb">JI</div><div class="skn">JIRA & Defect Mgmt</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d2" onclick="om('fvc')"><div class="skb">FVC</div><div class="skn">Field Value Comparison</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d3" onclick="om('tax')"><div class="skb">1040</div><div class="skn">1040 / 1040NR / FBAR</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv" onclick="om('reg')"><div class="skb">QA</div><div class="skn">Regression & UAT Testing</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d1" onclick="om('tr')"><div class="skb">TR</div><div class="skn">Tax Research</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d2" onclick="om('ado')"><div class="skb">ADO</div><div class="skn">Azure DevOps</div><div class="skh">Tap to learn more →</div></div>
+      <div class="skc rv d3" onclick="om('tsr')"><div class="skb">TSR</div><div class="skn">TSR Management</div><div class="skh">Tap to learn more →</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools sp">
+  <div class="wrap">
+    <p class="ey rv">Tools & Platforms</p>
+    <h2 class="st rv">My Technology Stack</h2>
+    <div class="tlgrid">
+      <div class="tlc rv"><div class="tli">📘</div><div class="tln">Intuit Lacerte</div></div>
+      <div class="tlc rv d1"><div class="tli">📗</div><div class="tln">ProSeries</div></div>
+      <div class="tlc rv d2"><div class="tli">🔷</div><div class="tln">H&R Block</div></div>
+      <div class="tlc rv d3"><div class="tli">🦅</div><div class="tln">Drake</div></div>
+      <div class="tlc rv d4"><div class="tli">🔴</div><div class="tln">JIRA</div></div>
+      <div class="tlc rv d5"><div class="tli">☁️</div><div class="tln">Azure DevOps</div></div>
+      <div class="tlc rv"><div class="tli">🐙</div><div class="tln">GitHub</div></div>
+      <div class="tlc rv d1"><div class="tli">⚙️</div><div class="tln">Jenkins</div></div>
+      <div class="tlc rv d2"><div class="tli">🔬</div><div class="tln">Altova XML Spy</div></div>
+      <div class="tlc rv d3"><div class="tli">📄</div><div class="tln">XML Notepad</div></div>
+      <div class="tlc rv d4"><div class="tli">🧬</div><div class="tln">DNA</div></div>
+      <div class="tlc rv d5"><div class="tli">📝</div><div class="tln">Notepad++</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="ach" id="achievements">
+  <div class="wrap">
+    <p class="ey rv">Track Record</p>
+    <h2 class="st rv">My Achievements by the Numbers</h2>
+    <p class="ss rv d1">Concrete, measurable outcomes from four years of consistent, high-quality delivery across enterprise tax engagements.</p>
+    <div class="achgrid">
+      <div class="acard rv"><div class="an"><span data-count="4" data-suffix="+">0</span></div><div class="al">Years of Experience in Tax Technology</div></div>
+      <div class="acard rv d1"><div class="an"><span data-count="2000" data-suffix="+">0</span></div><div class="al">Tax Returns Prepared & Reviewed</div></div>
+      <div class="acard rv d2"><div class="an"><span data-count="100" data-suffix="%">0</span></div><div class="al">Compliance Success — Zero Failures</div></div>
+      <div class="acard rv d3"><div class="an">Top <span data-count="10">0</span></div><div class="al">Performer from 100+ Team</div></div>
+      <div class="acard rv d4"><div class="an"><span data-count="30" data-suffix="%">0</span></div><div class="al">Testing Efficiency Improvement</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="rec sp" id="testimonial">
+  <div class="wrap">
+    <p class="ey cx rv">Professional Recognition</p>
+    <h2 class="st cx rv">What Industry Leaders Say</h2>
+    <div class="rf rv d1">
+      <div class="rq">"Bhanu quickly learned our processes and tools, delivered prioritized work with high output, and consistently maintained a strong focus on quality and stability. He operated like a core team member, collaborated effectively across teams, and made meaningful contributions to our product delivery success. Based on his performance, I would be happy to recommend him for future opportunities."</div>
+      <div class="rau"><div class="rav">JW</div><div><div class="ran">Jessica Witcher</div><div class="rat">Senior Tax Analysis Programmer · Intuit Inc.</div></div></div>
+      <div class="rbadges"><span class="rb">✓ High Output Delivery</span><span class="rb">✓ Strong Attention to Detail</span><span class="rb">✓ Rapid Ramp-Up</span><span class="rb">✓ Team Collaboration</span><span class="rb">✓ Process Excellence</span><span class="rb">✓ Trusted Contributor</span><span class="rb">✓ Quality Focused</span></div>
+    </div>
+    <div class="rs rv d2"><strong style="color:var(--txt);">Additional Recognition:</strong> I received positive recognition from project leadership at both the US Plano team and Bangalore Nexus for consistent delivery quality, adaptability, professionalism, and readiness to contribute across multiple initiatives throughout the Intuit ProTax project.</div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="edu sp">
+  <div class="wrap">
+    <p class="ey rv">Academic Background</p>
+    <h2 class="st rv">Education</h2>
+    <div class="edgrid">
+      <div class="edc rv d1">
+        <div class="edi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <div><h3>MBA — Finance</h3><div class="esc">D.R. B.R. Ambedkar Institute of Management and Technology<br>Osmania University · Hyderabad, India</div><div class="eyr">2023 – 2025</div></div>
+      </div>
+      <div class="edc rv d2">
+        <div class="edi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <div><h3>B.Com — Computers</h3><div class="esc">Keshav Memorial Institute of Commerce and Science<br>Osmania University · Hyderabad, India</div><div class="eyr">2018 – 2021</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="ey rv">Get In Touch</p>
+    <h2 class="st rv">Let's Build Something Meaningful Together</h2>
+    <p class="ss rv d1">Interested in Tax Technology, Compliance, Tax Operations, Tax Transformation, or Enterprise Tax Solutions? I'd be happy to discuss how my experience can contribute to your organization.</p>
+    <div class="cgrid">
+      <div class="rv d2">
+        <div class="ccards">
+          <a class="cch" href="mailto:bhanuprasad26dec@gmail.com"><span class="cchi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg></span><span><div class="ccl">Email</div><div class="ccv">bhanuprasad26dec@gmail.com</div></span></a>
+          <a class="cch" href="tel:+917673979723"><span class="cchi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 15.66a19.79 19.79 0 01-3.07-8.67A2 2 0 011.72 5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L5.09 12.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></span><span><div class="ccl">Phone</div><div class="ccv">+91 7673979723</div></span></a>
+          <a class="cch" href="https://www.linkedin.com/in/bhanu-prasad-pochannapeta-89028225a" target="_blank" rel="noopener"><span class="cchi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span><div class="ccl">LinkedIn</div><div class="ccv">/in/bhanu-prasad-pochannapeta</div></span></a>
+          <a class="cch" href="https://wa.me/917673979723?text=Hi%20Bhanu%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect." target="_blank" rel="noopener"><span class="cchi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></span><span><div class="ccl">WhatsApp</div><div class="ccv">Message me directly</div></span></a>
+          <div class="cch" style="cursor:default;"><span class="cchi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><div class="ccl">Location</div><div class="ccv">Hyderabad, India</div></span></div>
+        </div>
+        <a href="resume.pdf" download class="btn bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download Resume</a>
+      </div>
+      <div class="cfw rv d3">
+        <h3>Send Me a Message</h3>
+        <form id="cf">
+          <div class="fr2">
+            <div class="fr"><label for="cfn">Name *</label><input id="cfn" name="name" type="text" placeholder="Your full name" required></div>
+            <div class="fr"><label for="cfc">Company</label><input id="cfc" name="company" type="text" placeholder="Organization"></div>
+          </div>
+          <div class="fr"><label for="cfe">Email *</label><input id="cfe" name="email" type="email" placeholder="you@company.com" required></div>
+          <div class="fr"><label for="cfm">Message *</label><textarea id="cfm" name="message" placeholder="Tell me about the role or opportunity..." required></textarea></div>
+          <button type="submit" class="btn bg bb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>Send Message</button>
+          <p class="fnote">Opens a pre-filled email in your mail client.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><p class="ftag">Open to Tax Technology, Tax Compliance, Tax Operations, Tax Transformation, Enterprise Tax Systems, and Quality Assurance opportunities.</p><p class="fsub">Pochannapeta Bhanu Prasad · Hyderabad, India · English · Hindi · Telugu</p></div>
+      <div class="flinks">
+        <a class="flink" href="mailto:bhanuprasad26dec@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg>bhanuprasad26dec@gmail.com</a>
+        <a class="flink" href="https://www.linkedin.com/in/bhanu-prasad-pochannapeta-89028225a" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn Profile</a>
+        <a class="flink" href="tel:+917673979723"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 15.66a19.79 19.79 0 01-3.07-8.67A2 2 0 011.72 5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L5.09 12.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>+91 7673979723</a>
+        <a class="flink" href="resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download Resume</a>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 Pochannapeta Bhanu Prasad. All rights reserved.</span><span>Tax Technology & Compliance Professional</span></div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTON -->
+<a href="#contact" class="fb" id="floatBtn">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+  Let's Connect
+</a>
+
+<!-- SKILL MODAL -->
+<div class="mo" id="modal" onclick="cm(event)">
+  <div class="md" role="dialog" aria-modal="true">
+    <button class="mclose" onclick="cd()" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <div class="mico"><span id="mb"></span></div>
+    <h3 id="mt"></h3>
+    <div class="mwl">What It Is</div><p id="mw"></p>
+    <div class="mwl">How I've Applied It</div><p id="mh"></p>
+    <div class="mimp" id="mi"></div>
+  </div>
+</div>
+
+<script>
+/* REVEAL */
+const ro = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vi');ro.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+
+/* COUNTERS */
+function ac(el){
+  const t=parseFloat(el.dataset.count),s=el.dataset.suffix||'',d=1600,st=performance.now();
+  function tk(n){const p=Math.min((n-st)/d,1),e=1-Math.pow(1-p,3),v=Math.round(e*t);el.textContent=v.toLocaleString()+s;if(p<1)requestAnimationFrame(tk);else el.textContent=t.toLocaleString()+s;}
+  requestAnimationFrame(tk);
+}
+const co=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){ac(x.target);co.unobserve(x.target);}}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+/* NAV */
+const burger=document.getElementById('burger'),nl=document.getElementById('navLinks');
+burger.addEventListener('click',()=>{const o=nl.classList.toggle('op');burger.classList.toggle('op',o);burger.setAttribute('aria-expanded',o);});
+nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('op');burger.classList.remove('op');burger.setAttribute('aria-expanded',false);}));
+
+/* DARK MODE */
+const tb=document.getElementById('themeBtn'),ti=document.getElementById('themeIco');
+const moon='<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>';
+const sun='<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>';
+let dk=false;
+tb.addEventListener('click',()=>{dk=!dk;document.documentElement.setAttribute('data-theme',dk?'dark':'light');ti.innerHTML=dk?moon:sun;});
+
+/* FLOAT BTN */
+window.addEventListener('scroll',()=>document.getElementById('floatBtn').classList.toggle('show',scrollY>500));
+
+/* EXPAND EXP */
+function tog(id){document.getElementById(id).classList.toggle('op');}
+
+/* SKILL MODAL DATA */
+const sd={
+  ats:{b:'ATS',t:'ATS Validation',w:'Assurance Testing System (ATS) validation verifies that tax software returns meet IRS and state DOR requirements through structured test submissions before regulatory approval.',h:'I validate ATS test returns across all six form modules and 10+ states for Intuit\'s Lacerte/ProSeries and H&R Block\'s platforms — preparing, submitting, and reviewing ATS returns from client setup through approval sign-off.',i:'💼 Maintained 100% Print Form Approval compliance across all ATS cycles for Tax Years 2022–2025. Zero failures during state certification submissions.'},
+  mef:{b:'MeF',t:'IRS MeF Compliance',w:'IRS Modernized e-File (MeF) is the system through which tax returns are electronically transmitted to the IRS. Compliance means ensuring software-generated e-file packages conform to IRS XML schema specifications.',h:'I verify e-file output against IRS MeF specifications before every release — reviewing OSI publications, schema updates, and e-file rejection codes to keep test coverage current. I validate schema integrity using Altova XML Spy.',i:'💼 Supported IRS MeF-ready releases for Lacerte, ProSeries, and H&R Block DIY. Identified pre-release schema mismatches that would have triggered e-file rejections for filing taxpayers.'},
+  xml:{b:'XML',t:'XML/XSD Validation',w:'XML/XSD validation verifies that an XML data file conforms to its defined schema (XSD). In tax software, this ensures e-file transmissions follow IRS-prescribed data structures precisely.',h:'I use Altova XML Spy and XML Notepad to validate XML output against IRS MeF XSD schemas — cross-referencing schema version changes with IRS publication updates and flagging deviations before release gates.',i:'💼 Prevented multiple pre-release schema failures that would have caused e-file rejections at IRS transmission. Cleared XML/XSD validation checkpoints consistently across all reviewed form sets.'},
+  dor:{b:'DOR',t:'State DOR Certification',w:'State DOR certification is the formal approval process where a tax software vendor proves to a state\'s Department of Revenue that their platform correctly handles that state\'s tax law before being permitted to e-file returns.',h:'I led end-to-end DOR certification for Kentucky and Utah at H&R Block — managing TSRs, coordinating with state reviewers, executing ATS submissions, and handling documentation through approval. At Intuit, I support multi-state validation across 10+ states.',i:'💼 Successfully achieved DOR certification for KY and UT, enabling H&R Block to offer e-filing in those states. Validated compliance across 10+ states for Intuit\'s ProTax platforms.'},
+  bar:{b:'2D',t:'2D Barcode Testing',w:'2D barcode testing verifies that paper-filed tax returns generate accurate, scannable barcodes encoding all return data in machine-readable format for state and federal agency processing.',h:'I validate 2D barcode generation across all form modules and states — confirming barcode data matches return content and meets agency scanning requirements. I flag barcode failures as high-priority given their impact on paper processing.',i:'💼 Maintained 100% 2D barcode compliance across all reviewed states and form types for TY24–TY25. Zero barcode compliance failures during testing cycles.'},
+  jira:{b:'JI',t:'JIRA & Defect Management',w:'JIRA is the industry-standard defect tracking platform used to document bugs, assign priorities, track resolution, and manage regression cycles across software releases.',h:'I own the full defect lifecycle in JIRA — from identification through documentation, developer coordination, regression testing, and sign-off. I track defects across multiple release cycles and ensure nothing falls through during high-volume testing periods.',i:'💼 Coordinated defect resolution across onsite US and offshore India teams on Intuit ProTax. Zero critical defects escaped to production on monitored releases.'},
+  fvc:{b:'FVC',t:'Field Value Comparison',w:'Field Value Comparison (FVC) tests whether data entered in a tax software UI maps correctly to corresponding fields in the generated e-file XML or .TAX file — a critical control for filing accuracy.',h:'At H&R Block, I executed systematic FVC testing across the DIY platform — comparing user-entered values against XML output field by field to detect data mapping errors, truncation issues, and calculation discrepancies before state release.',i:'💼 Detected and escalated multiple data mapping errors that would have caused incorrect state tax return submissions. FVC testing directly prevented mis-filed returns during peak filing season.'},
+  tax:{b:'1040',t:'Form 1040 / 1040NR / FBAR',w:'Form 1040 is the US individual income tax return. 1040NR is for non-resident aliens. FBAR (FinCEN 114) is the Foreign Bank Account Report for US persons with offshore accounts exceeding $10,000.',h:'I prepared and reviewed 2,000+ of these returns at KHOB Solutions — handling complex multi-income situations, foreign income, ITIN applications, and FBAR filings. This first-hand preparation experience is what lets me test tax software as someone who understands what the form is doing, not just what field it maps to.',i:'💼 2,000+ returns processed with high accuracy. Zero IRS rejections from preparation errors. This foundation is what differentiates my QA work from analysts who only know the software side.'},
+  reg:{b:'QA',t:'Regression & UAT Testing',w:'Regression testing verifies new code changes haven\'t broken existing functionality. UAT (User Acceptance Testing) confirms software meets business and regulatory requirements before deployment.',h:'I execute regression test suites across Lacerte and ProSeries form modules following every code change — ensuring prior-cycle validated functionality stays intact. I support UAT sign-offs that serve as the final gate before IRS submission windows open.',i:'💼 Supported successful UAT sign-offs for multiple tax year releases. Identified regression defects introduced by late-cycle code changes before they reached production.'},
+  tr:{b:'TR',t:'Tax Research',w:'Tax research is the analysis of IRS regulations, revenue rulings, tax codes, and state DOR guidance to determine correct tax treatment or validate software behavior against current law.',h:'At KHOB I researched IRS code sections and state rules to minimize client tax liability within compliance bounds. In my QA roles, I apply the same discipline to read IRS MeF specifications and DOR bulletins — translating regulatory changes into test case requirements.',i:'💼 In QA roles, this research capability means I identify compliance gaps that non-tax QA professionals consistently miss. It\'s the reason I can write test cases from a specification rather than needing someone to translate it for me.'},
+  ado:{b:'ADO',t:'Azure DevOps',w:'Azure DevOps is Microsoft\'s end-to-end platform for software development, including project management, version control, CI/CD pipelines, and test management workflows.',h:'I use Azure DevOps for test case management, work item tracking, and release pipeline coordination on Intuit and H&R Block engagements. I manage test plans and track execution results through ADO during active release cycles.',i:'💼 Maintained structured test documentation in ADO across multiple release cycles, enabling clear audit trails and release readiness reporting for compliance-sensitive tax software deployments.'},
+  tsr:{b:'TSR',t:'TSR Management',w:'Tax Sample Request (TSR) management is the process of coordinating tax return samples required by state Departments of Revenue for software certification — specific return scenarios demonstrating correct handling of state tax law.',h:'At H&R Block, I managed the full TSR process for Kentucky and Utah — identifying required return scenarios, preparing sample returns, coordinating submission with state reviewers, and tracking approval through the DOR certification cycle.',i:'💼 Successful TSR completion was the critical milestone enabling H&R Block to offer e-filing in KY and UT. TSR management is a specialized skill most QA professionals never encounter.'}
+};
+function om(k){const d=sd[k];if(!d)return;document.getElementById('mb').textContent=d.b;document.getElementById('mt').textContent=d.t;document.getElementById('mw').textContent=d.w;document.getElementById('mh').textContent=d.h;document.getElementById('mi').textContent=d.i;document.getElementById('modal').classList.add('op');document.body.style.overflow='hidden';}
+function cd(){document.getElementById('modal').classList.remove('op');document.body.style.overflow='';}
+function cm(e){if(e.target===document.getElementById('modal'))cd();}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cd();});
+
+/* FORM */
+document.getElementById('cf').addEventListener('submit',function(e){
+  e.preventDefault();
+  const n=this.name.value.trim(),c=this.company.value.trim(),em=this.email.value.trim(),m=this.message.value.trim();
+  const s=encodeURIComponent('Portfolio Inquiry from '+n+(c?' ('+c+')':''));
+  const b=encodeURIComponent('Name: '+n+'\nCompany: '+c+'\nEmail: '+em+'\n\nMessage:\n'+m);
+  window.location.href='mailto:bhanuprasad26dec@gmail.com?subject='+s+'&body='+b;
+});
+</script>
+</body>
+</html>
